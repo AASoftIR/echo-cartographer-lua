@@ -1,0 +1,22 @@
+# LÖVE / Lua generated files
+*.love
+*.zip
+*.exe
+*.dll
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary folders
+tmp/
+temp/
+build/
+dist/
